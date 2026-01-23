@@ -1,0 +1,12 @@
+body{
+    background: $gray-100;
+}
+
+a.logo{
+    text-decoration: none;
+    display: flex;
+    margin-bottom: 0;
+}
+.form-control.input-with-errors {
+  border: 2px solid $danger;
+}
