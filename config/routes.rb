@@ -5,6 +5,7 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
-  root "pages#home"
+  resources :entries
+  root "entries#index"
   get 'about', to: 'pages#about'
 end
