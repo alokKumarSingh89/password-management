@@ -3,6 +3,16 @@
     <div class="col">
         <div class="card mb-4">
             <div class="card-body">
+                <% if @entry.errors.any? %>
+                <div class="alert alert-danger">
+                    <h4>The following errors prevented the entry from being saved:</h4>
+                    <ul>
+                        <% @entry.errors.full_messages.each do |message| %>
+                        <li><%= message %></li>
+                        <% end %>
+                    </ul>
+                </div>
+                <% end %>
                 <%= form_with model: @entry, local: true do |form| %>
                 <div class="form-floating mb-3">
                     <%= form.text_field :name, class: "form-control", placeholder: "Name" %>
