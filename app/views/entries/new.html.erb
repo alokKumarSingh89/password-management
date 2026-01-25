@@ -1,4 +1,8 @@
-<h1>Entry</h1>
+<%= turbo_frame_tag "entry_dashboard" do %>
+<div class="d-flex align-items-center justify-content-between">
+    <h3>New Entry</h3>
+    <%= link_to "Cancel", entries_path, class: "btn btn-sm btn-outline-danger" %>
+</div>
 <div class="row">
     <div class="col">
         <div class="card mb-4">
@@ -36,3 +40,4 @@
         </div>
     </div>
 </div>
+<% end %>
