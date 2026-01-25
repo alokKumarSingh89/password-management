@@ -8,4 +8,7 @@ module ApplicationHelper
         current_page?(edit_user_registration_path)
     end
     
+    def render_flash_stream
+        turbo_stream.update('flash', partial: 'shared/flash')
+    end
 end
